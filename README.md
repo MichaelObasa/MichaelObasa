@@ -1,19 +1,10 @@
-# Michael Obasa
+I'm Michael. I'm building [Openshard](https://github.com/openshard/openshard), which keeps receipts for AI coding agents.
 
-Founder and engineer building [Openshard](https://github.com/openshard/openshard). I make developer tools, AI infrastructure and cloud systems.
+I was testing lots of different agents and had no neutral way to see what each one did, what it cost, or whether the tests really passed. So I started building it.
 
-## Openshard
-Receipts for AI coding agents. It records what an agent did, checks the work, and keeps a durable record of every run. Works with Claude Code, Codex, Cursor, OpenCode and more.
+Other things I'm working on (both private for now):
 
-`pip install openshard` ·
+- **Tether**: a desktop app that follows your calls and pulls up what you need while they're happening
+- **Scribe**: give it a YouTube link and it files a summary, key points and the full transcript in my Google Drive
 
-## Side projects
-- **Tether**: a local-first desktop assistant that connects your workspace to AI, with source-level evidence.
-- **Scribe**: an ingestion tool for building a personal knowledge system.
-
-## Previously
-- **Draftley**: AI writing copilot, reached 30 paying customers.
-- **Indexr**: non-custodial crypto index funds.
-
-## Stack
-`Python` `TypeScript` `AWS` `Azure` `Terraform` `Docker` `Linux` `GitHub Actions`
+I'm on [X](https://x.com/MichaelObasa) if you want to talk.
